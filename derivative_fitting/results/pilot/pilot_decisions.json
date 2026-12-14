@@ -1,0 +1,40 @@
+{
+  "num_hidden_layers": 3,
+  "width": 128,
+  "n_params": 49921,
+  "P1_rule": "eligible: most params",
+  "omega0": {
+    "SIREN": 10.0,
+    "FINER": 10.0
+  },
+  "test_omegas": [
+    4,
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "omega_max": 128,
+  "omega_regularity": 16,
+  "n_train": 4096,
+  "steps": 16000,
+  "P4_frac_plateau": 0.6666666666666666,
+  "pilot_lr": {
+    "FINER|m0": 0.0003,
+    "FINER|m1": 0.0001,
+    "FINER|m2": 0.0001,
+    "Ripple|m0": 0.0003,
+    "Ripple|m1": 0.003,
+    "Ripple|m2": 0.001,
+    "Ripple_softplus|m0": 0.0003,
+    "Ripple_softplus|m1": 0.001,
+    "Ripple_softplus|m2": 0.001,
+    "Ripple_ungated|m0": 0.0001,
+    "Ripple_ungated|m1": 0.0003,
+    "Ripple_ungated|m2": 0.001,
+    "SIREN|m0": 0.0003,
+    "SIREN|m1": 0.0001,
+    "SIREN|m2": 0.0001
+  }
+}

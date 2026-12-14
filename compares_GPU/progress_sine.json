@@ -1,0 +1,19 @@
+{
+  "phase": "sensitivity",
+  "task": "helmholtz",
+  "model": "sine",
+  "lr": 0.0003,
+  "step": 12000,
+  "max_steps": 12000,
+  "val_loss": [
+    3.6381709378474625e-06,
+    9.173991202260368e-06,
+    1.0035281775344629e-05,
+    2.1506722987396643e-05,
+    1.2941391105414368e-05
+  ],
+  "elapsed": 76.60694117700041,
+  "status": "complete",
+  "primary_tasks": 11,
+  "sensitivity_runs": 5
+}

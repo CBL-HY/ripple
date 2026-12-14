@@ -1,0 +1,107 @@
+{
+  "primary_metric": "psnr_final",
+  "primary_contrasts": {
+    "gating": [
+      "Ripple",
+      "Ripple_ungated"
+    ],
+    "smoothness": [
+      "Ripple",
+      "Ripple_softplus"
+    ]
+  },
+  "secondary_contrasts": {
+    "soft_vs_ungated": [
+      "Ripple_softplus",
+      "Ripple_ungated"
+    ]
+  },
+  "noise_k": 2.0,
+  "bootstrap": {
+    "kind": "hierarchical: images, then seeds within image",
+    "n_boot": 10000,
+    "ci": 95
+  },
+  "test": "paired Wilcoxon signed-rank over images, Holm within family",
+  "descriptors": [
+    "high_ratio",
+    "mean_grad_energy",
+    "smooth_fraction"
+  ],
+  "descriptor_test": "Spearman, Holm over 2 contrasts x 3 descriptors, exploratory",
+  "finer_near_failure_gap_db": 3.0,
+  "convergence": {
+    "psnr_thresholds": [
+      30,
+      35,
+      40
+    ],
+    "log_steps": [
+      50,
+      100,
+      250,
+      500,
+      1000,
+      2000,
+      4000,
+      8000
+    ],
+    "source": "loss_history in final.pt (full-batch MSE before each update)"
+  },
+  "stratification": {
+    "sigma": 1.0,
+    "kind": "pooled absolute thresholds over all test pixels",
+    "quantiles": [
+      0.2,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "thresholds": [
+      0.0022504174415563143,
+      0.006233524184785925,
+      0.015769374606229767,
+      0.042511775435501546
+    ],
+    "min_pixel_fraction": 0.01,
+    "smooth_q30": 0.0038393389906471584
+  },
+  "spectral": {
+    "bands": [
+      [
+        0,
+        0.05
+      ],
+      [
+        0.05,
+        0.15
+      ],
+      [
+        0.15,
+        0.3
+      ],
+      [
+        0.3,
+        0.5
+      ],
+      [
+        0.5,
+        0.71
+      ]
+    ],
+    "windows": [
+      "none",
+      "hann"
+    ],
+    "include_rule": {
+      "min_images_consistent": 14,
+      "min_bands": 2,
+      "windows_must_agree": true
+    }
+  },
+  "vis_images": [
+    "0688.png",
+    "0350.png",
+    "0372.png"
+  ]
+}

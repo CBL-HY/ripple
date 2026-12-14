@@ -1,0 +1,97 @@
+[
+  {
+    "task": "poisson_edit",
+    "model": "sine",
+    "seed": 0,
+    "selected_step": 11000,
+    "metrics": {
+      "mse": 1.5400270569898566e-07,
+      "relative_l2": 0.0010812402470037341,
+      "max_abs_error": 0.0015895962715148926,
+      "gradient_rmse": 0.002825262024998665
+    },
+    "checkpoint": "runs/final_poisson_edit_sine_lr0.001/seed_0.pt",
+    "prediction": "predictions/poisson_edit_sine_0.npz",
+    "device": "cuda:0",
+    "lr": 0.001,
+    "parameters": 8577,
+    "max_steps": 12000,
+    "group_seconds": 44.40125168599843
+  },
+  {
+    "task": "poisson_edit",
+    "model": "sine",
+    "seed": 1,
+    "selected_step": 10500,
+    "metrics": {
+      "mse": 4.2304115766000905e-08,
+      "relative_l2": 0.0005666949436999857,
+      "max_abs_error": 0.0007123649120330811,
+      "gradient_rmse": 0.0019568365532904863
+    },
+    "checkpoint": "runs/final_poisson_edit_sine_lr0.001/seed_1.pt",
+    "prediction": "predictions/poisson_edit_sine_1.npz",
+    "device": "cuda:0",
+    "lr": 0.001,
+    "parameters": 8577,
+    "max_steps": 12000,
+    "group_seconds": 44.40125168599843
+  },
+  {
+    "task": "poisson_edit",
+    "model": "sine",
+    "seed": 2,
+    "selected_step": 11500,
+    "metrics": {
+      "mse": 4.422975763418435e-08,
+      "relative_l2": 0.0005794491153210402,
+      "max_abs_error": 0.00073256716132164,
+      "gradient_rmse": 0.0020751331467181444
+    },
+    "checkpoint": "runs/final_poisson_edit_sine_lr0.001/seed_2.pt",
+    "prediction": "predictions/poisson_edit_sine_2.npz",
+    "device": "cuda:0",
+    "lr": 0.001,
+    "parameters": 8577,
+    "max_steps": 12000,
+    "group_seconds": 44.40125168599843
+  },
+  {
+    "task": "poisson_edit",
+    "model": "sine",
+    "seed": 3,
+    "selected_step": 10000,
+    "metrics": {
+      "mse": 9.797339117767478e-08,
+      "relative_l2": 0.0008624066831544042,
+      "max_abs_error": 0.0010101795196533203,
+      "gradient_rmse": 0.002576848492026329
+    },
+    "checkpoint": "runs/final_poisson_edit_sine_lr0.001/seed_3.pt",
+    "prediction": "predictions/poisson_edit_sine_3.npz",
+    "device": "cuda:0",
+    "lr": 0.001,
+    "parameters": 8577,
+    "max_steps": 12000,
+    "group_seconds": 44.40125168599843
+  },
+  {
+    "task": "poisson_edit",
+    "model": "sine",
+    "seed": 4,
+    "selected_step": 10000,
+    "metrics": {
+      "mse": 1.5049906210151676e-07,
+      "relative_l2": 0.0010688701877370477,
+      "max_abs_error": 0.0012690424919128418,
+      "gradient_rmse": 0.003547711530700326
+    },
+    "checkpoint": "runs/final_poisson_edit_sine_lr0.001/seed_4.pt",
+    "prediction": "predictions/poisson_edit_sine_4.npz",
+    "device": "cuda:0",
+    "lr": 0.001,
+    "parameters": 8577,
+    "max_steps": 12000,
+    "group_seconds": 44.40125168599843
+  }
+]

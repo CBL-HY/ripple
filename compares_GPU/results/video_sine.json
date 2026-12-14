@@ -1,0 +1,97 @@
+[
+  {
+    "task": "video",
+    "model": "sine",
+    "seed": 0,
+    "selected_step": 12000,
+    "metrics": {
+      "mse": 1.5300898326131573e-07,
+      "relative_l2": 0.000735880748834461,
+      "max_abs_error": 0.0031505823135375977,
+      "psnr_db": 68.15283070709916
+    },
+    "checkpoint": "runs/final_video_sine_lr0.001/seed_0.pt",
+    "prediction": "predictions/video_sine_0.npz",
+    "device": "cuda:0",
+    "lr": 0.001,
+    "parameters": 8641,
+    "max_steps": 12000,
+    "group_seconds": 20.236257068998384
+  },
+  {
+    "task": "video",
+    "model": "sine",
+    "seed": 1,
+    "selected_step": 12000,
+    "metrics": {
+      "mse": 6.888927828185842e-07,
+      "relative_l2": 0.001561438082717359,
+      "max_abs_error": 0.0038067400455474854,
+      "psnr_db": 61.61848365107748
+    },
+    "checkpoint": "runs/final_video_sine_lr0.001/seed_1.pt",
+    "prediction": "predictions/video_sine_1.npz",
+    "device": "cuda:0",
+    "lr": 0.001,
+    "parameters": 8641,
+    "max_steps": 12000,
+    "group_seconds": 20.236257068998384
+  },
+  {
+    "task": "video",
+    "model": "sine",
+    "seed": 2,
+    "selected_step": 12000,
+    "metrics": {
+      "mse": 7.218853852464235e-07,
+      "relative_l2": 0.0015983912162482738,
+      "max_abs_error": 0.004240632057189941,
+      "psnr_db": 61.41531750500113
+    },
+    "checkpoint": "runs/final_video_sine_lr0.001/seed_2.pt",
+    "prediction": "predictions/video_sine_2.npz",
+    "device": "cuda:0",
+    "lr": 0.001,
+    "parameters": 8641,
+    "max_steps": 12000,
+    "group_seconds": 20.236257068998384
+  },
+  {
+    "task": "video",
+    "model": "sine",
+    "seed": 3,
+    "selected_step": 11500,
+    "metrics": {
+      "mse": 1.112535073843901e-06,
+      "relative_l2": 0.001984293106943369,
+      "max_abs_error": 0.005828559398651123,
+      "psnr_db": 59.53686288538712
+    },
+    "checkpoint": "runs/final_video_sine_lr0.001/seed_3.pt",
+    "prediction": "predictions/video_sine_3.npz",
+    "device": "cuda:0",
+    "lr": 0.001,
+    "parameters": 8641,
+    "max_steps": 12000,
+    "group_seconds": 20.236257068998384
+  },
+  {
+    "task": "video",
+    "model": "sine",
+    "seed": 4,
+    "selected_step": 11500,
+    "metrics": {
+      "mse": 1.296887432999938e-07,
+      "relative_l2": 0.0006774856592528522,
+      "max_abs_error": 0.002635955810546875,
+      "psnr_db": 68.87097718093686
+    },
+    "checkpoint": "runs/final_video_sine_lr0.001/seed_4.pt",
+    "prediction": "predictions/video_sine_4.npz",
+    "device": "cuda:0",
+    "lr": 0.001,
+    "parameters": 8641,
+    "max_steps": 12000,
+    "group_seconds": 20.236257068998384
+  }
+]

@@ -1,0 +1,97 @@
+[
+  {
+    "task": "audio_bach",
+    "model": "ripple",
+    "seed": 0,
+    "selected_step": 12000,
+    "metrics": {
+      "mse": 0.011813606135547161,
+      "relative_l2": 0.4060260057449341,
+      "max_abs_error": 0.49431806802749634,
+      "snr_db": 7.828922984129871
+    },
+    "checkpoint": "runs/final_audio_bach_ripple_lr0.001/seed_0.pt",
+    "prediction": "predictions/audio_bach_ripple_0.npz",
+    "device": "cuda:1",
+    "lr": 0.001,
+    "parameters": 8513,
+    "max_steps": 12000,
+    "group_seconds": 19.965864903999318
+  },
+  {
+    "task": "audio_bach",
+    "model": "ripple",
+    "seed": 1,
+    "selected_step": 12000,
+    "metrics": {
+      "mse": 0.01392551138997078,
+      "relative_l2": 0.44082701206207275,
+      "max_abs_error": 0.6533862352371216,
+      "snr_db": 7.114636031307087
+    },
+    "checkpoint": "runs/final_audio_bach_ripple_lr0.001/seed_1.pt",
+    "prediction": "predictions/audio_bach_ripple_1.npz",
+    "device": "cuda:1",
+    "lr": 0.001,
+    "parameters": 8513,
+    "max_steps": 12000,
+    "group_seconds": 19.965864903999318
+  },
+  {
+    "task": "audio_bach",
+    "model": "ripple",
+    "seed": 2,
+    "selected_step": 12000,
+    "metrics": {
+      "mse": 0.01196640357375145,
+      "relative_l2": 0.40864333510398865,
+      "max_abs_error": 0.6664581298828125,
+      "snr_db": 7.7731115989762785
+    },
+    "checkpoint": "runs/final_audio_bach_ripple_lr0.001/seed_2.pt",
+    "prediction": "predictions/audio_bach_ripple_2.npz",
+    "device": "cuda:1",
+    "lr": 0.001,
+    "parameters": 8513,
+    "max_steps": 12000,
+    "group_seconds": 19.965864903999318
+  },
+  {
+    "task": "audio_bach",
+    "model": "ripple",
+    "seed": 3,
+    "selected_step": 12000,
+    "metrics": {
+      "mse": 0.013251202180981636,
+      "relative_l2": 0.43002158403396606,
+      "max_abs_error": 0.7054862380027771,
+      "snr_db": 7.330194907403854
+    },
+    "checkpoint": "runs/final_audio_bach_ripple_lr0.001/seed_3.pt",
+    "prediction": "predictions/audio_bach_ripple_3.npz",
+    "device": "cuda:1",
+    "lr": 0.001,
+    "parameters": 8513,
+    "max_steps": 12000,
+    "group_seconds": 19.965864903999318
+  },
+  {
+    "task": "audio_bach",
+    "model": "ripple",
+    "seed": 4,
+    "selected_step": 12000,
+    "metrics": {
+      "mse": 0.011600790545344353,
+      "relative_l2": 0.4023522138595581,
+      "max_abs_error": 0.4970439672470093,
+      "snr_db": 7.907872094303862
+    },
+    "checkpoint": "runs/final_audio_bach_ripple_lr0.001/seed_4.pt",
+    "prediction": "predictions/audio_bach_ripple_4.npz",
+    "device": "cuda:1",
+    "lr": 0.001,
+    "parameters": 8513,
+    "max_steps": 12000,
+    "group_seconds": 19.965864903999318
+  }
+]

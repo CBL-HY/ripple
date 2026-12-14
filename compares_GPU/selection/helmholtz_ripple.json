@@ -1,0 +1,110 @@
+{
+  "selected_lr": 0.001,
+  "criterion": "mean best validation constraint loss across tuning seeds",
+  "candidates": [
+    {
+      "signature": "1210e7505a415537795124ce6e3318dfb6906beccf65bb22f4ef979cb424e7e2",
+      "task": "helmholtz",
+      "model": "ripple",
+      "seeds": [
+        100,
+        101
+      ],
+      "lr": 3e-05,
+      "steps": 3000,
+      "selected_steps": [
+        3000,
+        3000
+      ],
+      "validation": [
+        3539.795654296875,
+        3137.20556640625
+      ],
+      "parameters": 8577,
+      "group_seconds": 22.240750634002325,
+      "device": "cuda:1",
+      "gpu_name": "NVIDIA GeForce RTX 3090 Ti",
+      "validation_hash": "a51b44b15a1a57a18cb4ee0a3bef013bb126d84608f8231287e27cc91f45d8b5",
+      "cuda_peak_allocated_mb": 185.677734375,
+      "path": "runs/tune_helmholtz_ripple_lr3e-05"
+    },
+    {
+      "signature": "5bad0026055e8134204cdc666c41c6b8b0b3506de297b4f9c40dcefc16e439a8",
+      "task": "helmholtz",
+      "model": "ripple",
+      "seeds": [
+        100,
+        101
+      ],
+      "lr": 0.0001,
+      "steps": 3000,
+      "selected_steps": [
+        3000,
+        3000
+      ],
+      "validation": [
+        120.1788330078125,
+        129.32981872558594
+      ],
+      "parameters": 8577,
+      "group_seconds": 22.242946366997785,
+      "device": "cuda:1",
+      "gpu_name": "NVIDIA GeForce RTX 3090 Ti",
+      "validation_hash": "a51b44b15a1a57a18cb4ee0a3bef013bb126d84608f8231287e27cc91f45d8b5",
+      "cuda_peak_allocated_mb": 185.677734375,
+      "path": "runs/tune_helmholtz_ripple_lr0.0001"
+    },
+    {
+      "signature": "127e460fa59e35c25c52de368cd6501b15c0373f39f55e7a90cb2a60a83ecdc5",
+      "task": "helmholtz",
+      "model": "ripple",
+      "seeds": [
+        100,
+        101
+      ],
+      "lr": 0.0003,
+      "steps": 3000,
+      "selected_steps": [
+        3000,
+        3000
+      ],
+      "validation": [
+        0.27298352122306824,
+        0.4170270264148712
+      ],
+      "parameters": 8577,
+      "group_seconds": 22.570970083001157,
+      "device": "cuda:1",
+      "gpu_name": "NVIDIA GeForce RTX 3090 Ti",
+      "validation_hash": "a51b44b15a1a57a18cb4ee0a3bef013bb126d84608f8231287e27cc91f45d8b5",
+      "cuda_peak_allocated_mb": 185.677734375,
+      "path": "runs/tune_helmholtz_ripple_lr0.0003"
+    },
+    {
+      "signature": "adb56367dccd5f777fb61bb46a89cb59684b3c247e30337c8111c57b391a28a0",
+      "task": "helmholtz",
+      "model": "ripple",
+      "seeds": [
+        100,
+        101
+      ],
+      "lr": 0.001,
+      "steps": 3000,
+      "selected_steps": [
+        3000,
+        3000
+      ],
+      "validation": [
+        0.26015937328338623,
+        0.27523931860923767
+      ],
+      "parameters": 8577,
+      "group_seconds": 22.264989267998317,
+      "device": "cuda:1",
+      "gpu_name": "NVIDIA GeForce RTX 3090 Ti",
+      "validation_hash": "a51b44b15a1a57a18cb4ee0a3bef013bb126d84608f8231287e27cc91f45d8b5",
+      "cuda_peak_allocated_mb": 185.677734375,
+      "path": "runs/tune_helmholtz_ripple_lr0.001"
+    }
+  ]
+}

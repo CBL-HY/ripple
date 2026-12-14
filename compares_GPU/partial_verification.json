@@ -1,0 +1,310 @@
+{
+  "status": "subset_passed",
+  "final_runs": 50,
+  "checkpoint_replays": 50,
+  "checks": [
+    {
+      "task": "audio_bach",
+      "model": "sine",
+      "seed": 0,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "audio_bach",
+      "model": "sine",
+      "seed": 1,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "audio_bach",
+      "model": "sine",
+      "seed": 2,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "audio_bach",
+      "model": "sine",
+      "seed": 3,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "audio_bach",
+      "model": "sine",
+      "seed": 4,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "audio_bach",
+      "model": "ripple",
+      "seed": 0,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "audio_bach",
+      "model": "ripple",
+      "seed": 1,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "audio_bach",
+      "model": "ripple",
+      "seed": 2,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "audio_bach",
+      "model": "ripple",
+      "seed": 3,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "audio_bach",
+      "model": "ripple",
+      "seed": 4,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "audio_counting",
+      "model": "sine",
+      "seed": 0,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "audio_counting",
+      "model": "sine",
+      "seed": 1,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "audio_counting",
+      "model": "sine",
+      "seed": 2,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "audio_counting",
+      "model": "sine",
+      "seed": 3,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "audio_counting",
+      "model": "sine",
+      "seed": 4,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "audio_counting",
+      "model": "ripple",
+      "seed": 0,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "audio_counting",
+      "model": "ripple",
+      "seed": 1,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "audio_counting",
+      "model": "ripple",
+      "seed": 2,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "audio_counting",
+      "model": "ripple",
+      "seed": 3,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "audio_counting",
+      "model": "ripple",
+      "seed": 4,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "video",
+      "model": "sine",
+      "seed": 0,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "video",
+      "model": "sine",
+      "seed": 1,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "video",
+      "model": "sine",
+      "seed": 2,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "video",
+      "model": "sine",
+      "seed": 3,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "video",
+      "model": "sine",
+      "seed": 4,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "video",
+      "model": "ripple",
+      "seed": 0,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "video",
+      "model": "ripple",
+      "seed": 1,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "video",
+      "model": "ripple",
+      "seed": 2,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "video",
+      "model": "ripple",
+      "seed": 3,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "video",
+      "model": "ripple",
+      "seed": 4,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "poisson_gradient",
+      "model": "sine",
+      "seed": 0,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "poisson_gradient",
+      "model": "sine",
+      "seed": 1,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "poisson_gradient",
+      "model": "sine",
+      "seed": 2,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "poisson_gradient",
+      "model": "sine",
+      "seed": 3,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "poisson_gradient",
+      "model": "sine",
+      "seed": 4,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "poisson_gradient",
+      "model": "ripple",
+      "seed": 0,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "poisson_gradient",
+      "model": "ripple",
+      "seed": 1,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "poisson_gradient",
+      "model": "ripple",
+      "seed": 2,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "poisson_gradient",
+      "model": "ripple",
+      "seed": 3,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "poisson_gradient",
+      "model": "ripple",
+      "seed": 4,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "poisson_laplacian",
+      "model": "sine",
+      "seed": 0,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "poisson_laplacian",
+      "model": "sine",
+      "seed": 1,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "poisson_laplacian",
+      "model": "sine",
+      "seed": 2,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "poisson_laplacian",
+      "model": "sine",
+      "seed": 3,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "poisson_laplacian",
+      "model": "sine",
+      "seed": 4,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "poisson_laplacian",
+      "model": "ripple",
+      "seed": 0,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "poisson_laplacian",
+      "model": "ripple",
+      "seed": 1,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "poisson_laplacian",
+      "model": "ripple",
+      "seed": 2,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "poisson_laplacian",
+      "model": "ripple",
+      "seed": 3,
+      "max_replay_difference": 0.0
+    },
+    {
+      "task": "poisson_laplacian",
+      "model": "ripple",
+      "seed": 4,
+      "max_replay_difference": 0.0
+    }
+  ],
+  "selection": "passed",
+  "paired_test_data": "passed",
+  "source_hashes": "passed"
+}

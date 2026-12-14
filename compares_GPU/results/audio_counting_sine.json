@@ -1,0 +1,97 @@
+[
+  {
+    "task": "audio_counting",
+    "model": "sine",
+    "seed": 0,
+    "selected_step": 12000,
+    "metrics": {
+      "mse": 0.00037239387165755033,
+      "relative_l2": 0.08700200915336609,
+      "max_abs_error": 0.07485681772232056,
+      "snr_db": 21.209414360467864
+    },
+    "checkpoint": "runs/final_audio_counting_sine_lr0.001/seed_0.pt",
+    "prediction": "predictions/audio_counting_sine_0.npz",
+    "device": "cuda:0",
+    "lr": 0.001,
+    "parameters": 8513,
+    "max_steps": 12000,
+    "group_seconds": 18.41746795400104
+  },
+  {
+    "task": "audio_counting",
+    "model": "sine",
+    "seed": 1,
+    "selected_step": 12000,
+    "metrics": {
+      "mse": 0.00020333818974904716,
+      "relative_l2": 0.06428912281990051,
+      "max_abs_error": 0.07549506425857544,
+      "snr_db": 23.837249996848495
+    },
+    "checkpoint": "runs/final_audio_counting_sine_lr0.001/seed_1.pt",
+    "prediction": "predictions/audio_counting_sine_1.npz",
+    "device": "cuda:0",
+    "lr": 0.001,
+    "parameters": 8513,
+    "max_steps": 12000,
+    "group_seconds": 18.41746795400104
+  },
+  {
+    "task": "audio_counting",
+    "model": "sine",
+    "seed": 2,
+    "selected_step": 12000,
+    "metrics": {
+      "mse": 0.0003224768443033099,
+      "relative_l2": 0.08096126466989517,
+      "max_abs_error": 0.10977321863174438,
+      "snr_db": 21.83445432953534
+    },
+    "checkpoint": "runs/final_audio_counting_sine_lr0.001/seed_2.pt",
+    "prediction": "predictions/audio_counting_sine_2.npz",
+    "device": "cuda:0",
+    "lr": 0.001,
+    "parameters": 8513,
+    "max_steps": 12000,
+    "group_seconds": 18.41746795400104
+  },
+  {
+    "task": "audio_counting",
+    "model": "sine",
+    "seed": 3,
+    "selected_step": 12000,
+    "metrics": {
+      "mse": 0.00032306110369972885,
+      "relative_l2": 0.0810345783829689,
+      "max_abs_error": 0.07164835929870605,
+      "snr_db": 21.82659246280852
+    },
+    "checkpoint": "runs/final_audio_counting_sine_lr0.001/seed_3.pt",
+    "prediction": "predictions/audio_counting_sine_3.npz",
+    "device": "cuda:0",
+    "lr": 0.001,
+    "parameters": 8513,
+    "max_steps": 12000,
+    "group_seconds": 18.41746795400104
+  },
+  {
+    "task": "audio_counting",
+    "model": "sine",
+    "seed": 4,
+    "selected_step": 12000,
+    "metrics": {
+      "mse": 0.00027266325196251273,
+      "relative_l2": 0.07444599270820618,
+      "max_abs_error": 0.07106414437294006,
+      "snr_db": 22.563173491225324
+    },
+    "checkpoint": "runs/final_audio_counting_sine_lr0.001/seed_4.pt",
+    "prediction": "predictions/audio_counting_sine_4.npz",
+    "device": "cuda:0",
+    "lr": 0.001,
+    "parameters": 8513,
+    "max_steps": 12000,
+    "group_seconds": 18.41746795400104
+  }
+]

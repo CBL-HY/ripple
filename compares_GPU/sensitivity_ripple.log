@@ -1,0 +1,28 @@
+/media/binlin/ed4067da-2306-4431-ba72-c76a1d6c8e2d/mini_projects/activation/conda/envs/act_func/lib/python3.10/site-packages/torch/backends/__init__.py:46: UserWarning: Please use the new API settings to control TF32 behavior, such as torch.backends.cudnn.conv.fp32_precision = 'tf32' or torch.backends.cuda.matmul.fp32_precision = 'ieee'. Old settings, e.g, torch.backends.cuda.matmul.allow_tf32 = True, torch.backends.cudnn.allow_tf32 = True, allowTF32CuDNN() and allowTF32CuBLAS() will be deprecated after Pytorch 2.9. Please see https://pytorch.org/docs/main/notes/cuda.html#tensorfloat-32-tf32-on-ampere-and-later-devices (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:80.)
+  self.setter(val)
+sensitivity_helmholtz_ripple_lr0.0003: 0/12000 val=12232 seconds=0.1
+sensitivity_helmholtz_ripple_lr0.0003: 500/12000 val=215.98 seconds=4.1
+sensitivity_helmholtz_ripple_lr0.0003: 1000/12000 val=13.805 seconds=8.0
+sensitivity_helmholtz_ripple_lr0.0003: 1500/12000 val=1.135 seconds=11.8
+sensitivity_helmholtz_ripple_lr0.0003: 2000/12000 val=0.32562 seconds=15.6
+sensitivity_helmholtz_ripple_lr0.0003: 2500/12000 val=0.25267 seconds=19.3
+sensitivity_helmholtz_ripple_lr0.0003: 3000/12000 val=0.24252 seconds=23.2
+sensitivity_helmholtz_ripple_lr0.0003: 3500/12000 val=0.24186 seconds=27.1
+sensitivity_helmholtz_ripple_lr0.0003: 4000/12000 val=0.24325 seconds=31.0
+sensitivity_helmholtz_ripple_lr0.0003: 4500/12000 val=0.24257 seconds=34.9
+sensitivity_helmholtz_ripple_lr0.0003: 5000/12000 val=0.24116 seconds=38.9
+sensitivity_helmholtz_ripple_lr0.0003: 5500/12000 val=0.24286 seconds=42.9
+sensitivity_helmholtz_ripple_lr0.0003: 6000/12000 val=0.24319 seconds=46.8
+sensitivity_helmholtz_ripple_lr0.0003: 6500/12000 val=0.24407 seconds=50.9
+sensitivity_helmholtz_ripple_lr0.0003: 7000/12000 val=0.24313 seconds=55.0
+sensitivity_helmholtz_ripple_lr0.0003: 7500/12000 val=0.24563 seconds=59.1
+sensitivity_helmholtz_ripple_lr0.0003: 8000/12000 val=0.24517 seconds=63.1
+sensitivity_helmholtz_ripple_lr0.0003: 8500/12000 val=0.24342 seconds=67.2
+sensitivity_helmholtz_ripple_lr0.0003: 9000/12000 val=0.24662 seconds=71.2
+sensitivity_helmholtz_ripple_lr0.0003: 9500/12000 val=0.2471 seconds=75.2
+sensitivity_helmholtz_ripple_lr0.0003: 10000/12000 val=0.2457 seconds=79.1
+sensitivity_helmholtz_ripple_lr0.0003: 10500/12000 val=0.24389 seconds=82.9
+sensitivity_helmholtz_ripple_lr0.0003: 11000/12000 val=0.24453 seconds=86.9
+sensitivity_helmholtz_ripple_lr0.0003: 11500/12000 val=0.24428 seconds=90.9
+sensitivity_helmholtz_ripple_lr0.0003: 12000/12000 val=0.24247 seconds=94.6
+SENSITIVITY COMPLETE ripple [0.9999966025352478, 1.0000026226043701, 0.9999960064888, 0.9999960660934448, 0.9999922513961792]

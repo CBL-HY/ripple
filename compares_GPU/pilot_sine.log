@@ -1,0 +1,8 @@
+/media/binlin/ed4067da-2306-4431-ba72-c76a1d6c8e2d/mini_projects/activation/conda/envs/act_func/lib/python3.10/site-packages/torch/backends/__init__.py:46: UserWarning: Please use the new API settings to control TF32 behavior, such as torch.backends.cudnn.conv.fp32_precision = 'tf32' or torch.backends.cuda.matmul.fp32_precision = 'ieee'. Old settings, e.g, torch.backends.cuda.matmul.allow_tf32 = True, torch.backends.cudnn.allow_tf32 = True, allowTF32CuDNN() and allowTF32CuBLAS() will be deprecated after Pytorch 2.9. Please see https://pytorch.org/docs/main/notes/cuda.html#tensorfloat-32-tf32-on-ampere-and-later-devices (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:80.)
+  self.setter(val)
+pilot_audio_bach_sine_lr0.0001: 0/100 val=0.072317 seconds=1.0
+pilot_audio_bach_sine_lr0.0001: 100/100 val=0.069071 seconds=1.4
+pilot_poisson_laplacian_sine_lr0.0001: 0/100 val=0.76881 seconds=0.1
+pilot_poisson_laplacian_sine_lr0.0001: 100/100 val=0.27676 seconds=0.7
+pilot_function_prior_sine_lr0.0001: 0/100 val=0.26386 seconds=0.1
+pilot_function_prior_sine_lr0.0001: 100/100 val=0.25918 seconds=0.4

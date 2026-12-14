@@ -1,0 +1,109 @@
+{
+  "round": 2,
+  "endpoint": "best",
+  "seeds": [
+    1001,
+    1002,
+    1003
+  ],
+  "activation_layers": 2,
+  "num_hidden_layers": 1,
+  "width": 16,
+  "n_params": 321,
+  "P1_selection": [
+    {
+      "arch": "2L*16",
+      "width": 16,
+      "n_params": 321,
+      "L": 9,
+      "C": 0,
+      "not_learnable": " -- ",
+      "controlled_min_best": -6.367013924776075,
+      "controlled_max_best": -2.031825780891387,
+      "max_abs_delta_bf": 1.914666080383661
+    },
+    {
+      "arch": "2L*32",
+      "width": 32,
+      "n_params": 1153,
+      "L": 9,
+      "C": 0,
+      "not_learnable": " -- ",
+      "controlled_min_best": -6.577030782739103,
+      "controlled_max_best": -2.055854147094129,
+      "max_abs_delta_bf": 1.983495503517207
+    },
+    {
+      "arch": "2L*64",
+      "width": 64,
+      "n_params": 4353,
+      "L": 9,
+      "C": 0,
+      "not_learnable": " -- ",
+      "controlled_min_best": -6.971733016523093,
+      "controlled_max_best": -2.7804125979026244,
+      "max_abs_delta_bf": 1.4665345957394123
+    }
+  ],
+  "omega0": {
+    "SIREN": 70.0,
+    "FINER": 80.0
+  },
+  "lr": {
+    "SIREN|m0": 0.0003,
+    "SIREN|m1": 0.0001,
+    "SIREN|m2": 0.0001,
+    "FINER|m0": 0.0003,
+    "FINER|m1": 0.001,
+    "FINER|m2": 0.0003,
+    "Ripple|m0": 0.003,
+    "Ripple|m1": 0.01,
+    "Ripple|m2": 0.01,
+    "Ripple_ungated|m0": 0.003,
+    "Ripple_ungated|m1": 0.01,
+    "Ripple_ungated|m2": 0.01,
+    "Ripple_softplus|m0": 0.003,
+    "Ripple_softplus|m1": 0.01,
+    "Ripple_softplus|m2": 0.01
+  },
+  "lr_extensions": [
+    {
+      "model": "Ripple",
+      "order": 0,
+      "lr": 0.01
+    },
+    {
+      "model": "Ripple",
+      "order": 1,
+      "lr": 0.01
+    },
+    {
+      "model": "Ripple",
+      "order": 2,
+      "lr": 0.01
+    },
+    {
+      "model": "SIREN",
+      "order": 1,
+      "lr": 3e-05
+    },
+    {
+      "model": "SIREN",
+      "order": 2,
+      "lr": 3e-05
+    }
+  ],
+  "test_omegas": [
+    4,
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "omega_max": 128,
+  "omega_regularity": 16,
+  "n_train": 1024,
+  "steps": 16000,
+  "P4_frac_plateau": 0.6333333333333333
+}

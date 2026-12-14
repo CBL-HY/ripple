@@ -1,0 +1,97 @@
+[
+  {
+    "task": "poisson_gradient",
+    "model": "ripple",
+    "seed": 0,
+    "selected_step": 11500,
+    "metrics": {
+      "mse": 0.25019264221191406,
+      "relative_l2": 0.9999698996543884,
+      "max_abs_error": 1.0000555515289307,
+      "gradient_rmse": 1.5699527263641357
+    },
+    "checkpoint": "runs/final_poisson_gradient_ripple_lr0.0003/seed_0.pt",
+    "prediction": "predictions/poisson_gradient_ripple_0.npz",
+    "device": "cuda:1",
+    "lr": 0.0003,
+    "parameters": 8577,
+    "max_steps": 12000,
+    "group_seconds": 47.02779476499927
+  },
+  {
+    "task": "poisson_gradient",
+    "model": "ripple",
+    "seed": 1,
+    "selected_step": 8500,
+    "metrics": {
+      "mse": 0.25018876791000366,
+      "relative_l2": 0.9999621510505676,
+      "max_abs_error": 1.000402808189392,
+      "gradient_rmse": 1.5702643394470215
+    },
+    "checkpoint": "runs/final_poisson_gradient_ripple_lr0.0003/seed_1.pt",
+    "prediction": "predictions/poisson_gradient_ripple_1.npz",
+    "device": "cuda:1",
+    "lr": 0.0003,
+    "parameters": 8577,
+    "max_steps": 12000,
+    "group_seconds": 47.02779476499927
+  },
+  {
+    "task": "poisson_gradient",
+    "model": "ripple",
+    "seed": 2,
+    "selected_step": 2500,
+    "metrics": {
+      "mse": 0.2501913011074066,
+      "relative_l2": 0.9999672174453735,
+      "max_abs_error": 1.0009732246398926,
+      "gradient_rmse": 1.5700228214263916
+    },
+    "checkpoint": "runs/final_poisson_gradient_ripple_lr0.0003/seed_2.pt",
+    "prediction": "predictions/poisson_gradient_ripple_2.npz",
+    "device": "cuda:1",
+    "lr": 0.0003,
+    "parameters": 8577,
+    "max_steps": 12000,
+    "group_seconds": 47.02779476499927
+  },
+  {
+    "task": "poisson_gradient",
+    "model": "ripple",
+    "seed": 3,
+    "selected_step": 7500,
+    "metrics": {
+      "mse": 0.2501901090145111,
+      "relative_l2": 0.9999648332595825,
+      "max_abs_error": 1.001405119895935,
+      "gradient_rmse": 1.5703619718551636
+    },
+    "checkpoint": "runs/final_poisson_gradient_ripple_lr0.0003/seed_3.pt",
+    "prediction": "predictions/poisson_gradient_ripple_3.npz",
+    "device": "cuda:1",
+    "lr": 0.0003,
+    "parameters": 8577,
+    "max_steps": 12000,
+    "group_seconds": 47.02779476499927
+  },
+  {
+    "task": "poisson_gradient",
+    "model": "ripple",
+    "seed": 4,
+    "selected_step": 7000,
+    "metrics": {
+      "mse": 0.2501978576183319,
+      "relative_l2": 0.9999803304672241,
+      "max_abs_error": 1.0001894235610962,
+      "gradient_rmse": 1.5702147483825684
+    },
+    "checkpoint": "runs/final_poisson_gradient_ripple_lr0.0003/seed_4.pt",
+    "prediction": "predictions/poisson_gradient_ripple_4.npz",
+    "device": "cuda:1",
+    "lr": 0.0003,
+    "parameters": 8577,
+    "max_steps": 12000,
+    "group_seconds": 47.02779476499927
+  }
+]

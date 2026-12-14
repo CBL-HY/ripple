@@ -1,0 +1,97 @@
+[
+  {
+    "task": "poisson_gradient",
+    "model": "sine",
+    "seed": 0,
+    "selected_step": 11500,
+    "metrics": {
+      "mse": 9.879384066380226e-08,
+      "relative_l2": 0.0006283688126131892,
+      "max_abs_error": 0.0009855926036834717,
+      "gradient_rmse": 0.0026103598065674305
+    },
+    "checkpoint": "runs/final_poisson_gradient_sine_lr0.001/seed_0.pt",
+    "prediction": "predictions/poisson_gradient_sine_0.npz",
+    "device": "cuda:0",
+    "lr": 0.001,
+    "parameters": 8577,
+    "max_steps": 12000,
+    "group_seconds": 41.089837976000126
+  },
+  {
+    "task": "poisson_gradient",
+    "model": "sine",
+    "seed": 1,
+    "selected_step": 10500,
+    "metrics": {
+      "mse": 2.4274592647088866e-07,
+      "relative_l2": 0.0009849759517237544,
+      "max_abs_error": 0.0012577176094055176,
+      "gradient_rmse": 0.003408243414014578
+    },
+    "checkpoint": "runs/final_poisson_gradient_sine_lr0.001/seed_1.pt",
+    "prediction": "predictions/poisson_gradient_sine_1.npz",
+    "device": "cuda:0",
+    "lr": 0.001,
+    "parameters": 8577,
+    "max_steps": 12000,
+    "group_seconds": 41.089837976000126
+  },
+  {
+    "task": "poisson_gradient",
+    "model": "sine",
+    "seed": 2,
+    "selected_step": 12000,
+    "metrics": {
+      "mse": 5.06393149635187e-08,
+      "relative_l2": 0.0004498767666518688,
+      "max_abs_error": 0.0008136332035064697,
+      "gradient_rmse": 0.002075572730973363
+    },
+    "checkpoint": "runs/final_poisson_gradient_sine_lr0.001/seed_2.pt",
+    "prediction": "predictions/poisson_gradient_sine_2.npz",
+    "device": "cuda:0",
+    "lr": 0.001,
+    "parameters": 8577,
+    "max_steps": 12000,
+    "group_seconds": 41.089837976000126
+  },
+  {
+    "task": "poisson_gradient",
+    "model": "sine",
+    "seed": 3,
+    "selected_step": 11500,
+    "metrics": {
+      "mse": 1.9496104641802958e-07,
+      "relative_l2": 0.0008827212732285261,
+      "max_abs_error": 0.0013933181762695312,
+      "gradient_rmse": 0.0028678022790700197
+    },
+    "checkpoint": "runs/final_poisson_gradient_sine_lr0.001/seed_3.pt",
+    "prediction": "predictions/poisson_gradient_sine_3.npz",
+    "device": "cuda:0",
+    "lr": 0.001,
+    "parameters": 8577,
+    "max_steps": 12000,
+    "group_seconds": 41.089837976000126
+  },
+  {
+    "task": "poisson_gradient",
+    "model": "sine",
+    "seed": 4,
+    "selected_step": 11000,
+    "metrics": {
+      "mse": 6.836370403107139e-08,
+      "relative_l2": 0.0005227120127528906,
+      "max_abs_error": 0.0011013373732566833,
+      "gradient_rmse": 0.0023797708563506603
+    },
+    "checkpoint": "runs/final_poisson_gradient_sine_lr0.001/seed_4.pt",
+    "prediction": "predictions/poisson_gradient_sine_4.npz",
+    "device": "cuda:0",
+    "lr": 0.001,
+    "parameters": 8577,
+    "max_steps": 12000,
+    "group_seconds": 41.089837976000126
+  }
+]

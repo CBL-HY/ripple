@@ -1,0 +1,97 @@
+[
+  {
+    "task": "audio_bach",
+    "model": "sine",
+    "seed": 0,
+    "selected_step": 7000,
+    "metrics": {
+      "mse": 2.239878540422069e-06,
+      "relative_l2": 0.005590811371803284,
+      "max_abs_error": 0.011369322426617146,
+      "snr_db": 45.050503202821176
+    },
+    "checkpoint": "runs/final_audio_bach_sine_lr0.001/seed_0.pt",
+    "prediction": "predictions/audio_bach_sine_0.npz",
+    "device": "cuda:0",
+    "lr": 0.001,
+    "parameters": 8513,
+    "max_steps": 12000,
+    "group_seconds": 18.24554263099708
+  },
+  {
+    "task": "audio_bach",
+    "model": "sine",
+    "seed": 1,
+    "selected_step": 7000,
+    "metrics": {
+      "mse": 3.6425401503947796e-06,
+      "relative_l2": 0.007129593752324581,
+      "max_abs_error": 0.021715201437473297,
+      "snr_db": 42.938704315024935
+    },
+    "checkpoint": "runs/final_audio_bach_sine_lr0.001/seed_1.pt",
+    "prediction": "predictions/audio_bach_sine_1.npz",
+    "device": "cuda:0",
+    "lr": 0.001,
+    "parameters": 8513,
+    "max_steps": 12000,
+    "group_seconds": 18.24554263099708
+  },
+  {
+    "task": "audio_bach",
+    "model": "sine",
+    "seed": 2,
+    "selected_step": 7000,
+    "metrics": {
+      "mse": 2.6428468117956072e-05,
+      "relative_l2": 0.019204305484890938,
+      "max_abs_error": 0.040701717138290405,
+      "snr_db": 34.33202788560583
+    },
+    "checkpoint": "runs/final_audio_bach_sine_lr0.001/seed_2.pt",
+    "prediction": "predictions/audio_bach_sine_2.npz",
+    "device": "cuda:0",
+    "lr": 0.001,
+    "parameters": 8513,
+    "max_steps": 12000,
+    "group_seconds": 18.24554263099708
+  },
+  {
+    "task": "audio_bach",
+    "model": "sine",
+    "seed": 3,
+    "selected_step": 7500,
+    "metrics": {
+      "mse": 3.6269832435209537e-06,
+      "relative_l2": 0.0071143521927297115,
+      "max_abs_error": 0.007990032434463501,
+      "snr_db": 42.95729278139379
+    },
+    "checkpoint": "runs/final_audio_bach_sine_lr0.001/seed_3.pt",
+    "prediction": "predictions/audio_bach_sine_3.npz",
+    "device": "cuda:0",
+    "lr": 0.001,
+    "parameters": 8513,
+    "max_steps": 12000,
+    "group_seconds": 18.24554263099708
+  },
+  {
+    "task": "audio_bach",
+    "model": "sine",
+    "seed": 4,
+    "selected_step": 7500,
+    "metrics": {
+      "mse": 2.5143503279423385e-08,
+      "relative_l2": 0.0005923460703343153,
+      "max_abs_error": 0.0008949488401412964,
+      "snr_db": 64.54848976676995
+    },
+    "checkpoint": "runs/final_audio_bach_sine_lr0.001/seed_4.pt",
+    "prediction": "predictions/audio_bach_sine_4.npz",
+    "device": "cuda:0",
+    "lr": 0.001,
+    "parameters": 8513,
+    "max_steps": 12000,
+    "group_seconds": 18.24554263099708
+  }
+]

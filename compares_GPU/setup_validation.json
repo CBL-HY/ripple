@@ -1,0 +1,77 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "model": "sine",
+      "task": "audio_bach",
+      "max_relative_gradient_difference": 5.23258677276317e-07
+    },
+    {
+      "model": "sine",
+      "task": "poisson_gradient",
+      "max_relative_gradient_difference": 5.689641966455383e-07
+    },
+    {
+      "model": "sine",
+      "task": "poisson_laplacian",
+      "max_relative_gradient_difference": 7.013165372882213e-07
+    },
+    {
+      "model": "sine",
+      "task": "sdf",
+      "max_relative_gradient_difference": 7.302008953047334e-07
+    },
+    {
+      "model": "sine",
+      "task": "wave",
+      "max_relative_gradient_difference": 6.526012157337391e-07
+    },
+    {
+      "model": "sine",
+      "task": "inverse_helmholtz",
+      "max_relative_gradient_difference": 6.004008241689007e-07
+    },
+    {
+      "model": "sine",
+      "task": "function_prior",
+      "max_relative_gradient_difference": 2.817599238369439e-07
+    },
+    {
+      "model": "ripple",
+      "task": "audio_bach",
+      "max_relative_gradient_difference": 1.9545482246030588e-06
+    },
+    {
+      "model": "ripple",
+      "task": "poisson_gradient",
+      "max_relative_gradient_difference": 3.248978828196414e-06
+    },
+    {
+      "model": "ripple",
+      "task": "poisson_laplacian",
+      "max_relative_gradient_difference": 3.320496489322977e-06
+    },
+    {
+      "model": "ripple",
+      "task": "sdf",
+      "max_relative_gradient_difference": 3.6614294458559016e-06
+    },
+    {
+      "model": "ripple",
+      "task": "wave",
+      "max_relative_gradient_difference": 3.7319223338272423e-06
+    },
+    {
+      "model": "ripple",
+      "task": "inverse_helmholtz",
+      "max_relative_gradient_difference": 3.298279807495419e-06
+    },
+    {
+      "model": "ripple",
+      "task": "function_prior",
+      "max_relative_gradient_difference": 2.6822979748430953e-07
+    }
+  ],
+  "analytic_derivatives": "passed",
+  "paired_sampling_across_gpus": "passed"
+}

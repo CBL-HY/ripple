@@ -1,0 +1,19 @@
+{
+  "phase": "sensitivity",
+  "task": "helmholtz",
+  "model": "ripple",
+  "lr": 0.0003,
+  "step": 12000,
+  "max_steps": 12000,
+  "val_loss": [
+    0.23652029037475586,
+    0.23770296573638916,
+    0.23223961889743805,
+    0.2462521195411682,
+    0.25964370369911194
+  ],
+  "elapsed": 94.64293812899996,
+  "status": "complete",
+  "primary_tasks": 11,
+  "sensitivity_runs": 5
+}

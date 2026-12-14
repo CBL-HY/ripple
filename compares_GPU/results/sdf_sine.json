@@ -1,0 +1,112 @@
+[
+  {
+    "task": "sdf",
+    "model": "sine",
+    "seed": 0,
+    "selected_step": 12000,
+    "metrics": {
+      "mse": 7.1033218773663975e-06,
+      "relative_l2": 0.005852643400430679,
+      "max_abs_error": 0.01149970293045044,
+      "gradient_rmse": 0.009549845941364765,
+      "eikonal_mae": 0.008418845012784004,
+      "surface_abs_error": 0.0014188822824507952,
+      "sign_accuracy": 0.99932861328125
+    },
+    "checkpoint": "runs/final_sdf_sine_lr0.001/seed_0.pt",
+    "prediction": "predictions/sdf_sine_0.npz",
+    "device": "cuda:0",
+    "lr": 0.001,
+    "parameters": 8641,
+    "max_steps": 12000,
+    "group_seconds": 49.4594108550009
+  },
+  {
+    "task": "sdf",
+    "model": "sine",
+    "seed": 1,
+    "selected_step": 11500,
+    "metrics": {
+      "mse": 1.2877619155915454e-05,
+      "relative_l2": 0.00788023415952921,
+      "max_abs_error": 0.014443278312683105,
+      "gradient_rmse": 0.015896381810307503,
+      "eikonal_mae": 0.009814895689487457,
+      "surface_abs_error": 0.001820818753913045,
+      "sign_accuracy": 0.99908447265625
+    },
+    "checkpoint": "runs/final_sdf_sine_lr0.001/seed_1.pt",
+    "prediction": "predictions/sdf_sine_1.npz",
+    "device": "cuda:0",
+    "lr": 0.001,
+    "parameters": 8641,
+    "max_steps": 12000,
+    "group_seconds": 49.4594108550009
+  },
+  {
+    "task": "sdf",
+    "model": "sine",
+    "seed": 2,
+    "selected_step": 11000,
+    "metrics": {
+      "mse": 4.915079443890136e-06,
+      "relative_l2": 0.004868403542786837,
+      "max_abs_error": 0.009512841701507568,
+      "gradient_rmse": 0.010242155753076077,
+      "eikonal_mae": 0.008974370546638966,
+      "surface_abs_error": 0.0015065573388710618,
+      "sign_accuracy": 0.99945068359375
+    },
+    "checkpoint": "runs/final_sdf_sine_lr0.001/seed_2.pt",
+    "prediction": "predictions/sdf_sine_2.npz",
+    "device": "cuda:0",
+    "lr": 0.001,
+    "parameters": 8641,
+    "max_steps": 12000,
+    "group_seconds": 49.4594108550009
+  },
+  {
+    "task": "sdf",
+    "model": "sine",
+    "seed": 3,
+    "selected_step": 12000,
+    "metrics": {
+      "mse": 5.940178198216017e-06,
+      "relative_l2": 0.005352060776203871,
+      "max_abs_error": 0.011225342750549316,
+      "gradient_rmse": 0.010197912342846394,
+      "eikonal_mae": 0.008972828276455402,
+      "surface_abs_error": 0.0014282271731644869,
+      "sign_accuracy": 0.99945068359375
+    },
+    "checkpoint": "runs/final_sdf_sine_lr0.001/seed_3.pt",
+    "prediction": "predictions/sdf_sine_3.npz",
+    "device": "cuda:0",
+    "lr": 0.001,
+    "parameters": 8641,
+    "max_steps": 12000,
+    "group_seconds": 49.4594108550009
+  },
+  {
+    "task": "sdf",
+    "model": "sine",
+    "seed": 4,
+    "selected_step": 12000,
+    "metrics": {
+      "mse": 6.960673090361524e-06,
+      "relative_l2": 0.005793578922748566,
+      "max_abs_error": 0.015386402606964111,
+      "gradient_rmse": 0.010345999151468277,
+      "eikonal_mae": 0.00861496664583683,
+      "surface_abs_error": 0.0020882878452539444,
+      "sign_accuracy": 0.99908447265625
+    },
+    "checkpoint": "runs/final_sdf_sine_lr0.001/seed_4.pt",
+    "prediction": "predictions/sdf_sine_4.npz",
+    "device": "cuda:0",
+    "lr": 0.001,
+    "parameters": 8641,
+    "max_steps": 12000,
+    "group_seconds": 49.4594108550009
+  }
+]

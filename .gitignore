@@ -1,0 +1,92 @@
+# Whitelist: ignore everything, then re-include only the files that support
+# the reported results. Directories must be re-included before their contents.
+/*
+
+# ---- top level
+!/.gitignore
+!/README.md
+!/environment.yml
+!/modules_mlp.py
+!/tools.py
+!/test_ripple_variants.py
+!/test_experiments.py
+
+# ---- Section 4: image reconstruction (270 runs)
+!/image_fitting/
+/image_fitting/*
+!/image_fitting/sec4_utils.py
+!/image_fitting/image_fitting.ipynb
+!/image_fitting/4_1_setup.ipynb
+!/image_fitting/4_2_reconstruction_performance.ipynb
+!/image_fitting/4_3_spatial_spectral_error.ipynb
+!/image_fitting/results/
+/image_fitting/results/*
+!/image_fitting/results/*.csv
+!/image_fitting/results/image_psnr_comparison.png
+!/image_fitting/results/section4/
+
+# ---- image selection (DIV2K crops themselves are not redistributed)
+!/spectral_analysis/
+/spectral_analysis/*
+!/spectral_analysis/crop.ipynb
+!/spectral_analysis/grounping.ipynb
+!/spectral_analysis/selected_images_crop512.csv
+!/spectral_analysis/spectral_features_crop512.csv
+
+# ---- hyperparameter selection on the held-out camera image
+!/sine_learning_rate/
+!/learning_rate/
+/learning_rate/*
+!/learning_rate/results/
+/learning_rate/results/*
+!/learning_rate/results/*.csv
+!/sine_tuning/
+/sine_tuning/*
+!/sine_tuning/camera_sine_tuning.ipynb
+!/sine_tuning/results/
+/sine_tuning/results/*
+!/sine_tuning/results/*.csv
+!/beta_tuning/
+/beta_tuning/*
+!/beta_tuning/camera_beta_tuning.ipynb
+!/beta_tuning/results/
+/beta_tuning/results/*
+!/beta_tuning/results/*.csv
+
+# ---- Section 5: derivative fitting on 1D analytical signals
+!/derivative_fitting/
+/derivative_fitting/*
+!/derivative_fitting/protocol.md
+!/derivative_fitting/protocol.json
+!/derivative_fitting/sec5_utils.py
+!/derivative_fitting/5_0_pilot.ipynb
+!/derivative_fitting/5_1_pilot_round2.ipynb
+!/derivative_fitting/experiment_summary.html
+!/derivative_fitting/results/
+/derivative_fitting/results/*
+!/derivative_fitting/results/pilot_r2/
+/derivative_fitting/results/pilot_r2/*_jobs/
+!/derivative_fitting/results/pilot/
+/derivative_fitting/results/pilot/*_jobs/
+/derivative_fitting/results/pilot/*_loss.csv
+
+# ---- earlier Ripple vs. SIREN comparisons
+!/compares_GPU/
+/compares_GPU/runs/
+/compares_GPU/predictions/
+/compares_GPU/sensitivity/checkpoints/
+/compares_GPU/sensitivity/predictions/
+!/validate_reconstruct/
+/validate_reconstruct/results/*
+!/validate_reconstruct/results/metrics.csv
+!/validate_reconstruct/results/paired_summary.csv
+
+# ---- never
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.pt
+*.pth
+*.npy
+*.pkl
+.mpl/

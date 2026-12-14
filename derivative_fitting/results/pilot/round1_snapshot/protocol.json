@@ -1,0 +1,246 @@
+{
+  "status": "draft_pending_pilot",
+  "description": "Section 5 protocol (machine-readable). Human-readable: protocol.md",
+  "models": [
+    "SIREN",
+    "FINER",
+    "Ripple",
+    "Ripple_ungated",
+    "Ripple_softplus"
+  ],
+  "controlled": [
+    "Ripple_ungated",
+    "Ripple",
+    "Ripple_softplus"
+  ],
+  "activation": {
+    "a": 0.25,
+    "b": 40,
+    "beta": 20,
+    "init_mode": "balanced",
+    "omega_siren": 70,
+    "omega_finer": 80
+  },
+  "finer_derivative": "m=0 training: detached scale (original); m>=1 training and all evaluation: exact derivative",
+  "domain": [
+    -1,
+    1
+  ],
+  "orders": [
+    0,
+    1,
+    2
+  ],
+  "targets": {
+    "frequency_axis": {
+      "form": "sin(omega x)",
+      "omega_candidates": [
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ],
+      "omegas": null
+    },
+    "regularity_axis": {
+      "omega": 16,
+      "x0": 0.137,
+      "names": [
+        "lin_sin",
+        "abs_sin",
+        "lin_cos",
+        "abs_cos"
+      ],
+      "unidentifiable_cells": [
+        {
+          "target": "abs_cos",
+          "row": 2
+        }
+      ]
+    },
+    "validation": {
+      "VAL_A": "sin(23x+0.7)",
+      "VAL_B": "|x+0.29| cos(16x+0.4)",
+      "VAL_w": "sin(omega x+0.7)"
+    }
+  },
+  "training": {
+    "loss": "mean|D^m f - D^m u|^2 / mean|D^m u|^2 on training grid",
+    "grid": "cell midpoints + U(-h/4,h/4) jitter, rng seed 0",
+    "optimizer": "Adam(0.9,0.999,eps=1e-8), constant lr, full batch",
+    "dtype": "float32",
+    "n_train": null,
+    "num_hidden_layers": null,
+    "width": null,
+    "steps": null
+  },
+  "lr_selection": {
+    "grid": [
+      0.0001,
+      0.0003,
+      0.001,
+      0.003
+    ],
+    "seeds": [
+      1001,
+      1002
+    ],
+    "signals": [
+      "VAL_A",
+      "VAL_B"
+    ],
+    "swept": [
+      "SIREN",
+      "FINER",
+      "Ripple"
+    ],
+    "inherit_from_ripple": [
+      "Ripple_ungated",
+      "Ripple_softplus"
+    ],
+    "criterion": "mean over signals of seed-median log10 same-order error; diverged = worst",
+    "edge_rule": "extend grid by one step if optimum at edge",
+    "selected": null
+  },
+  "evaluation": {
+    "n_eval": 16384,
+    "interior_abs_x": 0.95,
+    "error": "e_mk = mean|P_mk(D^k f - D^k u)|^2 / mean|D^k u|^2; P_mk removes LS polynomial of degree m-k-1 if k<m",
+    "test_seeds": [
+      101,
+      102,
+      103,
+      104,
+      105
+    ]
+  },
+  "statistics": {
+    "summary": "seed median of log10 e, IQR",
+    "primary_contrasts": {
+      "gating": [
+        "Ripple",
+        "Ripple_ungated"
+      ],
+      "smoothness": [
+        "Ripple",
+        "Ripple_softplus"
+      ]
+    },
+    "secondary_contrasts": {
+      "soft_vs_ungated": [
+        "Ripple_softplus",
+        "Ripple_ungated"
+      ]
+    },
+    "bootstrap": {
+      "kind": "seeds, independently per model",
+      "n_boot": 10000,
+      "ci": 95,
+      "statistic": "difference of medians"
+    },
+    "within_condition_rule": "|Delta| > 2 SE on log10 e",
+    "across_conditions": "direction consistency only"
+  },
+  "prediction1": {
+    "decomposition": "f = double-integral of a.e. f'' + J (jump part)",
+    "dense_grid": 1048576,
+    "switch_detection": [
+      "f' discontinuity on dense grid",
+      "per-neuron preactivation zero crossings"
+    ]
+  },
+  "reserved_for_6_3": {
+    "m0_stratify_by": "|u'(x)| quintiles",
+    "kink_window": 0.05
+  },
+  "pilot": {
+    "seeds": [
+      1001,
+      1002
+    ],
+    "lr_grid": [
+      0.0001,
+      0.0003,
+      0.001,
+      0.003
+    ],
+    "saturation": 1e-06,
+    "P1": {
+      "num_hidden_layers": [
+        1,
+        2,
+        3
+      ],
+      "width": [
+        16,
+        32,
+        64,
+        128
+      ],
+      "signals": [
+        "VAL_A",
+        "VAL_B"
+      ],
+      "n_train": 1024,
+      "steps": 8000,
+      "rule": "eligible: no cell < 1e-6 and best m=0 e <= 1e-2 on both signals; pick most params (tie: deeper); fallback: among (b) fewest saturated cells"
+    },
+    "P5": {
+      "omega_siren": [
+        10,
+        30,
+        70
+      ],
+      "omega_finer": [
+        10,
+        30,
+        80
+      ],
+      "rule": "switch only if >1 decade better on >=2 of 3 orders"
+    },
+    "P2": {
+      "omegas": [
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ],
+      "rule": "keep if not all cells < 1e-6 and some model m=0 e < 0.1"
+    },
+    "P3": {
+      "n_train": [
+        256,
+        512,
+        1024,
+        2048,
+        4096
+      ],
+      "rule": "smallest N with >=90% cells within 0.2 decade of N=4096, none > 0.5, and >=20 points/period at omega_max"
+    },
+    "P4": {
+      "steps": 16000,
+      "checkpoints": [
+        1000,
+        2000,
+        4000,
+        8000,
+        16000
+      ],
+      "rule": "8000 if >=80% cells improve <=0.2 decade from 8k to 16k, else 16000"
+    },
+    "decisions": null
+  },
+  "beta_sweep_6_2": [
+    1,
+    5,
+    10,
+    20,
+    50,
+    100
+  ],
+  "changelog": []
+}

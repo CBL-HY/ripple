@@ -1,0 +1,53 @@
+{
+  "python": "3.10.18 (main, Jun  5 2025, 13:14:17) [GCC 11.2.0]",
+  "python_executable": "/media/binlin/ed4067da-2306-4431-ba72-c76a1d6c8e2d/mini_projects/activation/conda/envs/act_func/bin/python",
+  "torch": "2.9.0+cu128",
+  "cuda_build": "12.8",
+  "gpu": "NVIDIA GeForce RTX 3090 Ti",
+  "device": "cuda:1",
+  "platform": "Linux-6.11.0-21-generic-x86_64-with-glibc2.39",
+  "modules_sha256": "7ffa984e98ad62d3eb2ff00f1b475dbff09fb6fec005a4e8df6084cd79cfa6d2",
+  "benchmark_sha256": "0f783438d8e85b7c712e3e0798a7a2ab229ce2632a5451264689faa2faee52ad",
+  "config": {
+    "width": 64,
+    "hidden_layers": 3,
+    "prior_width": 32,
+    "lr_candidates": [
+      3e-05,
+      0.0001,
+      0.0003,
+      0.001
+    ],
+    "tuning_seeds": [
+      100,
+      101
+    ],
+    "final_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "tuning_steps": 3000,
+    "final_steps": 12000,
+    "validation_interval": 500,
+    "batch": 512,
+    "boundary_batch": 256,
+    "prior_fields": 4,
+    "prior_queries": 128,
+    "prior_context": 64,
+    "prior_train_fields": 256,
+    "test_points": 16384,
+    "test_prior_fields": 64,
+    "test_prior_queries": 512,
+    "adam_betas": [
+      0.9,
+      0.999
+    ],
+    "adam_eps": 1e-08,
+    "schedule": "cosine to 0.1 initial lr",
+    "precision": "float32, no AMP, TF32 off; float64 derivative diagnostics",
+    "selection": "lowest held-out constraint loss; no solution values for PDE tuning"
+  }
+}

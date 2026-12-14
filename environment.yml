@@ -1,0 +1,18 @@
+# Versions recorded from the environment used for all reported experiments.
+name: act_func
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10.18
+  - pip
+  - pip:
+      - torch==2.9.0          # CUDA 12.8 build was used
+      - numpy==2.2.6
+      - scipy==1.15.3
+      - pandas==2.3.3
+      - matplotlib==3.10.7
+      - scikit-image==0.25.2
+      - pillow==12.0.0
+      - tqdm==4.67.1
+      - ipykernel==6.30.1
+      - jupyter

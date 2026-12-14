@@ -1,0 +1,28 @@
+/media/binlin/ed4067da-2306-4431-ba72-c76a1d6c8e2d/mini_projects/activation/conda/envs/act_func/lib/python3.10/site-packages/torch/backends/__init__.py:46: UserWarning: Please use the new API settings to control TF32 behavior, such as torch.backends.cudnn.conv.fp32_precision = 'tf32' or torch.backends.cuda.matmul.fp32_precision = 'ieee'. Old settings, e.g, torch.backends.cuda.matmul.allow_tf32 = True, torch.backends.cudnn.allow_tf32 = True, allowTF32CuDNN() and allowTF32CuBLAS() will be deprecated after Pytorch 2.9. Please see https://pytorch.org/docs/main/notes/cuda.html#tensorfloat-32-tf32-on-ampere-and-later-devices (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:80.)
+  self.setter(val)
+sensitivity_helmholtz_sine_lr0.0003: 0/12000 val=0.68211 seconds=0.1
+sensitivity_helmholtz_sine_lr0.0003: 500/12000 val=0.0013887 seconds=3.4
+sensitivity_helmholtz_sine_lr0.0003: 1000/12000 val=0.0013341 seconds=6.7
+sensitivity_helmholtz_sine_lr0.0003: 1500/12000 val=0.0010884 seconds=9.8
+sensitivity_helmholtz_sine_lr0.0003: 2000/12000 val=0.0014801 seconds=12.9
+sensitivity_helmholtz_sine_lr0.0003: 2500/12000 val=0.00092062 seconds=16.2
+sensitivity_helmholtz_sine_lr0.0003: 3000/12000 val=0.00073104 seconds=19.4
+sensitivity_helmholtz_sine_lr0.0003: 3500/12000 val=0.00066971 seconds=22.6
+sensitivity_helmholtz_sine_lr0.0003: 4000/12000 val=0.00038995 seconds=25.8
+sensitivity_helmholtz_sine_lr0.0003: 4500/12000 val=0.0003949 seconds=28.8
+sensitivity_helmholtz_sine_lr0.0003: 5000/12000 val=0.00031893 seconds=31.9
+sensitivity_helmholtz_sine_lr0.0003: 5500/12000 val=0.00036443 seconds=35.1
+sensitivity_helmholtz_sine_lr0.0003: 6000/12000 val=0.00036534 seconds=38.2
+sensitivity_helmholtz_sine_lr0.0003: 6500/12000 val=9.5153e-05 seconds=41.3
+sensitivity_helmholtz_sine_lr0.0003: 7000/12000 val=0.00012522 seconds=44.6
+sensitivity_helmholtz_sine_lr0.0003: 7500/12000 val=9.8625e-05 seconds=47.8
+sensitivity_helmholtz_sine_lr0.0003: 8000/12000 val=2.9357e-05 seconds=51.0
+sensitivity_helmholtz_sine_lr0.0003: 8500/12000 val=3.3613e-05 seconds=54.3
+sensitivity_helmholtz_sine_lr0.0003: 9000/12000 val=1.7747e-05 seconds=57.4
+sensitivity_helmholtz_sine_lr0.0003: 9500/12000 val=1.5543e-05 seconds=60.7
+sensitivity_helmholtz_sine_lr0.0003: 10000/12000 val=7.535e-06 seconds=63.9
+sensitivity_helmholtz_sine_lr0.0003: 10500/12000 val=2.3475e-05 seconds=67.0
+sensitivity_helmholtz_sine_lr0.0003: 11000/12000 val=4.2796e-06 seconds=70.3
+sensitivity_helmholtz_sine_lr0.0003: 11500/12000 val=1.7098e-05 seconds=73.4
+sensitivity_helmholtz_sine_lr0.0003: 12000/12000 val=1.1459e-05 seconds=76.6
+SENSITIVITY COMPLETE sine [0.0006441107834689319, 0.00036030946648679674, 0.0007390584796667099, 0.0006807951140217483, 0.000592496944591403]

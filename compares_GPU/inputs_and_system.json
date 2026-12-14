@@ -1,0 +1,29 @@
+{
+  "modules_mlp.py": {
+    "sha256": "7ffa984e98ad62d3eb2ff00f1b475dbff09fb6fec005a4e8df6084cd79cfa6d2",
+    "bytes": 5600
+  },
+  "compares/run.py": {
+    "sha256": "37d53b92325e67ae71049cdbb1f039878ced2b169723d106755ce80c17aea45f",
+    "bytes": 10127
+  },
+  "siren_master/data/gt_bach.wav": {
+    "sha256": "023940a1bcc534349e16ff46f360ffbfffa993842961dbed955c168fd2f38190",
+    "bytes": 1232886
+  },
+  "siren_master/data/gt_counting.wav": {
+    "sha256": "5becf4851addadb660da353e0e6ea6fd653d4d71e5ea1ce1f6973b556ad397ad",
+    "bytes": 2151802
+  },
+  "libraries": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "torch": "2.9.0+cu128",
+    "python": "3.10.18 (main, Jun  5 2025, 13:14:17) [GCC 11.2.0]"
+  },
+  "nvidia_smi": "Mon Nov 23 21:33:46 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 550.120                Driver Version: 550.120        CUDA Version: 12.4     |\n|-----------------------------------------+------------------------+----------------------+\n| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA GeForce RTX 3090 Ti     Off |   00000000:01:00.0 Off |                  Off |\n| 32%   45C    P2            137W /  450W |     570MiB /  24564MiB |     41%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n|   1  NVIDIA GeForce RTX 3090 Ti     Off |   00000000:02:00.0 Off |                  Off |\n| 30%   45C    P2            114W /  450W |     522MiB /  24564MiB |     38%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n                                                                                         \n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|    0   N/A  N/A      2363      G   /usr/lib/xorg/Xorg                              4MiB |\n|    0   N/A  N/A    361022      C   conda/envs/act_func/bin/python                554MiB |\n|    1   N/A  N/A      2363      G   /usr/lib/xorg/Xorg                              4MiB |\n|    1   N/A  N/A    361023      C   conda/envs/act_func/bin/python                506MiB |\n+-----------------------------------------------------------------------------------------+\n",
+  "compares/results.jsonl": {
+    "sha256": "b576335c44bd3b5aa81a080b1c872b2f5bb5d3994b7c0f5a7fd8982595bca50b",
+    "snapshot": "baseline_CPU/results.jsonl"
+  }
+}

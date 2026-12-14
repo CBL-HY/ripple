@@ -1,0 +1,97 @@
+[
+  {
+    "task": "poisson_edit",
+    "model": "ripple",
+    "seed": 0,
+    "selected_step": 1500,
+    "metrics": {
+      "mse": 0.131719172000885,
+      "relative_l2": 0.9999597668647766,
+      "max_abs_error": 0.9998536705970764,
+      "gradient_rmse": 1.3802061080932617
+    },
+    "checkpoint": "runs/final_poisson_edit_ripple_lr0.0003/seed_0.pt",
+    "prediction": "predictions/poisson_edit_ripple_0.npz",
+    "device": "cuda:1",
+    "lr": 0.0003,
+    "parameters": 8577,
+    "max_steps": 12000,
+    "group_seconds": 49.82482098399851
+  },
+  {
+    "task": "poisson_edit",
+    "model": "ripple",
+    "seed": 1,
+    "selected_step": 2500,
+    "metrics": {
+      "mse": 0.13170446455478668,
+      "relative_l2": 0.9999039173126221,
+      "max_abs_error": 0.9993403553962708,
+      "gradient_rmse": 1.379926323890686
+    },
+    "checkpoint": "runs/final_poisson_edit_ripple_lr0.0003/seed_1.pt",
+    "prediction": "predictions/poisson_edit_ripple_1.npz",
+    "device": "cuda:1",
+    "lr": 0.0003,
+    "parameters": 8577,
+    "max_steps": 12000,
+    "group_seconds": 49.82482098399851
+  },
+  {
+    "task": "poisson_edit",
+    "model": "ripple",
+    "seed": 2,
+    "selected_step": 4000,
+    "metrics": {
+      "mse": 0.1317131072282791,
+      "relative_l2": 0.9999367594718933,
+      "max_abs_error": 1.0007517337799072,
+      "gradient_rmse": 1.3801846504211426
+    },
+    "checkpoint": "runs/final_poisson_edit_ripple_lr0.0003/seed_2.pt",
+    "prediction": "predictions/poisson_edit_ripple_2.npz",
+    "device": "cuda:1",
+    "lr": 0.0003,
+    "parameters": 8577,
+    "max_steps": 12000,
+    "group_seconds": 49.82482098399851
+  },
+  {
+    "task": "poisson_edit",
+    "model": "ripple",
+    "seed": 3,
+    "selected_step": 11000,
+    "metrics": {
+      "mse": 0.13170431554317474,
+      "relative_l2": 0.9999033808708191,
+      "max_abs_error": 0.9998233318328857,
+      "gradient_rmse": 1.379808783531189
+    },
+    "checkpoint": "runs/final_poisson_edit_ripple_lr0.0003/seed_3.pt",
+    "prediction": "predictions/poisson_edit_ripple_3.npz",
+    "device": "cuda:1",
+    "lr": 0.0003,
+    "parameters": 8577,
+    "max_steps": 12000,
+    "group_seconds": 49.82482098399851
+  },
+  {
+    "task": "poisson_edit",
+    "model": "ripple",
+    "seed": 4,
+    "selected_step": 9500,
+    "metrics": {
+      "mse": 0.1317211091518402,
+      "relative_l2": 0.999967098236084,
+      "max_abs_error": 1.0002684593200684,
+      "gradient_rmse": 1.3798574209213257
+    },
+    "checkpoint": "runs/final_poisson_edit_ripple_lr0.0003/seed_4.pt",
+    "prediction": "predictions/poisson_edit_ripple_4.npz",
+    "device": "cuda:1",
+    "lr": 0.0003,
+    "parameters": 8577,
+    "max_steps": 12000,
+    "group_seconds": 49.82482098399851
+  }
+]

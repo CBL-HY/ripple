@@ -1,0 +1,29 @@
+{
+  "args": {
+    "steps": 600,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "tasks": [
+      "audio_bach",
+      "audio_counting",
+      "video",
+      "poisson_gradient",
+      "poisson_laplacian",
+      "poisson_edit",
+      "sdf",
+      "helmholtz",
+      "wave",
+      "inverse_helmholtz",
+      "function_prior"
+    ]
+  },
+  "torch": "2.9.0+cu128",
+  "python": "3.10.18 (main, Jun  5 2025, 13:14:17) [GCC 11.2.0]",
+  "platform": "Linux-6.11.0-21-generic-x86_64-with-glibc2.39",
+  "threads": 1,
+  "cuda": false,
+  "modules_sha256": "7ffa984e98ad62d3eb2ff00f1b475dbff09fb6fec005a4e8df6084cd79cfa6d2"
+}
